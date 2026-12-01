@@ -1,5 +1,6 @@
 name: test 1109 push
 on:
+  workflow_dispatch:
   push:
     branches: [main]
 jobs:
