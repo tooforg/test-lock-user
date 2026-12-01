@@ -3,6 +3,7 @@ workflows:
     '.github/workflows/ci.yml':
         - 'tooforg/test-action-a@v1'
         - 'tooforg/test-action-b@v1'
+        - 'tooforg/test-action-c@v1'
 dependencies:
     'tooforg/test-action-a@v1':
         ref: 'v1'
@@ -11,6 +12,11 @@ dependencies:
         repo_id: 1451586468
     'tooforg/test-action-b@v1':
         ref: 'v1'
-        commit: 'sha1-1c56b56debff3794e2c38ef44febc8b7554dbe62'
+        commit: 'sha1-518ad1025299850a4078eaedc6fd567bc034886d'
         owner_id: 269852319
         repo_id: 1451586311
+    'tooforg/test-action-c@v1':
+        ref: 'v1'
+        commit: 'sha1-c08843ce580daec6a10d11fb6c95302eb320edad'
+        owner_id: 269852319
+        repo_id: 1479420513
